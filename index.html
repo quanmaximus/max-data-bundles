@@ -1,11 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> 
-<tittle>quan code allign="center" </tittle>
-<body  allign="center",color="#fff000", >
-
-</body>
-
-</body>
+<head>
+    <meta charset="UTF-8">
+    <title>Data Bundle Packages</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+<body>
+
+    <div class="container">
+        <h1>Select Your Data Bundle</h1>
+
+        <div class="bundle-card">
+            <h2>1 GB</h2>
+            <p class="price">KES 50</p>
+            <button onclick="selectBundle('1GB', 50)">Buy Now</button>
+        </div>
+
+        <div class="bundle-card">
+            <h2>3 GB</h2>
+            <p class="price">KES 120</p>
+            <button onclick="selectBundle('3GB', 120)">Buy Now</button>
+        </div>
+
+        <div class="bundle-card">
+            <h2>5 GB</h2>
+            <p class="price">KES 200</p>
+            <button onclick="selectBundle('5GB', 200)">Buy Now</button>
+        </div>
+
+        <div class="bundle-card">
+            <h2>10 GB</h2>
+            <p class="price">KES 350</p>
+            <button onclick="selectBundle('10GB', 350)">Buy Now</button>
+        </div>
+    </div>
+
+    <script>
+        function selectBundle(bundle, price) {
+            let phone = prompt("Enter your phone number (07xx or 01xx):");
+            if (phone != null && phone != "") {
+                alert("You are buying " + bundle + " for KES " + price + 
+                      "\nPhone: " + phone + 
+                      "\nPayment prompt will be sent shortly.");
+            }
+        }
+    </script>
+
+</body>
 </html>
